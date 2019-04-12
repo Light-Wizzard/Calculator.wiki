@@ -419,3 +419,11 @@ and what tools you use to code it,
 and how you translate that code into a Web App,
 that will run itself.
 
+I always have to read everything I write at least 3 times because I am dyslexic, 
+even then I see words in mind that are not in the text,
+so I miss many mistakes, and that is how I made the to begin with,
+so I will try to fix those as I go along, so this will require a lot of Updates,
+while I am writing it,
+since I am working on but the Tutorial and the Code,
+I have not even re-read this once.
+
