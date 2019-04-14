@@ -296,11 +296,8 @@ look at an AC Signal and you will see this:
 
 ```
  1 |x| | | |x| | | |x|
-
  0 | |x| |x| |x| |x| |
-
 -1 | | |x| | | |x| | |
-
    |0|1|2|3|4|5|6|7|9|
 ```
 
@@ -1071,3 +1068,5 @@ so I will try to fix those as I go along, so this will require a lot of Updates,
 while I am writing it,
 since I am working on both the Tutorial and the Code at the same time,
 so I may have not even re-read this once.
+
+
