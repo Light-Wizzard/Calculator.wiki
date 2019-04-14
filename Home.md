@@ -295,9 +295,9 @@ and not Dynamic,
 look at an AC Signal and you will see this:
 
 ```
- 1 |x| | | |x| | | |x|
- 0 | |x| |x| |x| |x| |
--1 | | |x| | | |x| | |
+ 1 |*| | | |*| | | |*|
+ 0 | |*| |*| |*| |*| |
+-1 | | |*| | | |*| | |
    |0|1|2|3|4|5|6|7|9|
 ```
 
