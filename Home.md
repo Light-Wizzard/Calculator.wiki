@@ -1,5 +1,7 @@
 Welcome to the Calculator wiki!
 
+Status of this Tutorial: [WebPageMaker](wiki/WebPageMaker) test working.
+
 This Calculator is not like most other Calculators, 
 I say that about every Calculator I have ever written, 
 and I have written a few in my lifetime, 
