@@ -80,18 +80,45 @@ The page it made for HTML5 for Chrome and en:
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="created" content="2019-04-21T00:12:48.510Z">
+<meta name="created" content="2019-04-26T05:48:06.545Z">
 </head>
 <body>
-<p id="test" class="testclass" lang="en">Testing 123...</p>
+    <a id="test_a" class="testclass" href="#test_video">Test link Video</a>
+    <br>
+    <abbr id="test_abbr" class="testclass" title="Element">Element is an HTML tag wiht no ending.</abbr>
+    <br>
+    <abbr id="test_acronum" class="testclass" title="Tag">Tag is an HTML Element with an ending.</abbr>
+    <br>
+    <address id="test_address" class="testclass">123 Anywhere way, Somewhere, 123456</address>
+    <br>
+    <object id="test_applet" name="test_applet" class="testclass" width="150" height="25"><param id="test_applet_parm" class="testclass" name="code" value="HelloWorld.class"></object>
+    <br>
+    <p id="test_p" class="testclass" lang="en">Click on the sun or on one of the planets to watch it closer:</p>
+    <img id="test_img" class="testclass" style="" src="planets.gif" width="145" height="126" usemap="#planetmap" alt="Planets">
+    <map id="planetmap" name="planetmap" class="testclass">
+        <area id="test_area_sun" alt="Sun" coords="0,0,82,126" href="sun.html" shape="rect">
+        <area id="test_area_mercury" alt="Mercury" coords="90,58,3" href="mercury.html" shape="circle">
+        <area id="test_area_venus" alt="Venus" coords="124,58,8" href="venus.html" shape="circle">
+    </map>
+    <article id="test_article" class="testclass">
+    <h1 id="test_h1" class="testclass">WebPageMaker News</h1>
+        <p id="test_article_p" class="testclass">WebPageMaker is an (X)HTML file maker.</p>
+    </article>
+    <p id="test_aside_p" class="testclass">WebPageMaker can be used in a CMS</p>
+    <aside id="test_aside" class="testclass">
+        <h2 id="test_aside_h2" class="testclass">CMS</h2>
+        <p id="test_article_p" class="testclass">A CMS is a Content Managament System</p>
+    </aside>
+    <audio controls="controls" id="test_audio"<source id="test_audio" src="audio.oga" id="undefined" type="audio/ogg id="undefined"><source id="test_audio" src="audio.mp3" id="undefined" type="audio/mpeg id="undefined">><source id="test_audio" src="audio.oga" id="undefined" type="audio/ogg id="undefined"><source id="test_audio" src="audio.mp3" id="undefined" type="audio/mpeg id="undefined"></audio>
 </body>
 </html>
 ```
 
-Not pretty, I call this Minimized level 1, each tag or element on its own line,
+This is pretty, Not pretty, I call this Minimized level 1, each tag or element on its own line,
 and no extra space for pretty,
-so I have some work to do, I need to set level padding.
-and I need to add a test for all tags and elements. 
+I added a prettyPrint function to set level padding,
+and I need to add a test for all tags and elements,
+I am up to audio tag.
 I imagine it will take me just as long to write all the Tests,
 as it did working on all the framework it took to make them,
 so about a week, and I would like the output to be pretty,
@@ -104,7 +131,8 @@ I wrote a fully functioning XHTML or HTML Framework called WebPageMaker,
 that can be used in JavaScript to make Web Pages, not DOM Pages, 
 I used Felgo FileUtils in my writeFile function, under Web Engines,
 you will not be able to run this, and would have to use LocalStorage Database instead,
-under Qt you will have to write your own function to write files to disk using C++.
+under Qt I had to write my own function to write files to disk using C++,
+I just finished it, so this test page can now copy binary files.
 
 The concept is clear, I can configure the Languages I support, 
 the DocTypes I support, and the Browsers I support, 
