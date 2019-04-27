@@ -114,33 +114,42 @@ The page it made for HTML5 for Chrome and en:
 </html>
 ```
 
-This is pretty, Not pretty, I call this Minimized level 1, each tag or element on its own line,
+This is pretty, Not pretty, I call this Minimized Level 1, each tag or element on its own line,
 and no extra space for pretty,
-I added a prettyPrint function to set level padding,
-and I need to add a test for all tags and elements,
-I am up to audio tag.
+I added a `prettyPrint` function to set level padding,
+setting it to 0, will set the Minimized Level to 1,
+and I still need to add a test for all tags and elements,
+I am up to audio tag, and much to my surprise, it just worked the first time,
+but I am still in the A's, so this is the A team,
+and I just love it when it a plan comes together.
 I imagine it will take me just as long to write all the Tests,
 as it did working on all the framework it took to make them,
 so about a week, and I would like the output to be pretty,
 without having to use a pretty function, and I will want to have the configuration options,
 so I can create Minimized files like this, with options to remove newlines,
-so you do not need to minimize your files, just specify the options.
+so you do not need to minimize your files, just specify the options,
+so it will have a minimizeIt function when complete.
 
 It is clear that with the currently under 8,000 lines of JavaScript,
 I wrote a fully functioning XHTML or HTML Framework called WebPageMaker,
 that can be used in JavaScript to make Web Pages, not DOM Pages, 
+but pages specific to the Browser, DocType and OS.
+
 I used Felgo FileUtils in my writeFile function, under Web Engines,
 you will not be able to run this, and would have to use LocalStorage Database instead,
 under Qt I had to write my own function to write files to disk using C++,
+this took a while, not as easy as I first thought, 
 I just finished it, so this test page can now copy binary files.
 
 The concept is clear, I can configure the Languages I support, 
 the DocTypes I support, and the Browsers I support, 
 and I still need to add a feature to create a mixed model, that uses JavaScript,
 so I can create a file that supports all Browsers in one file, 
-but that is not what I want to do, I want to point users to the correct folder,
+this is not as easy as it sounds, 
+and why that is not what I want to do, I want to point users to the correct folder,
 so the code is written just for their browser, using the correct Language,
-and DocType, which is a bigger deal when it comes to ePub or eBooks, and PDF formats.
+and DocType, which is a bigger deal when it comes to ePub or eBooks, and PDF formats,
+so I do not have an Hacks used as work arounds.
 
 This Library allows you to Programmatically create Web Pages,
 how you use it is up to you, and why I made it standalone,
