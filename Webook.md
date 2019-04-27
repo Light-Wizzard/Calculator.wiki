@@ -129,9 +129,11 @@ ${querylistbooks,"author=" + "AuthorName"}
 in the code I will have something that parses this file, and looks for a match,
 for example:
 
+```
  if (token.name === "querylistbooks") {
     return Db.bookquery(token.parm(1));
  }
+ ```
 
 This means I need a parser, and makes prototypes for tokens, then I need logic to run the functions,
 that is what will be included in this file, is the logic required, to parse the Paragraph field,
