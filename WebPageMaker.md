@@ -141,6 +141,8 @@ under Qt I had to write my own function to write files to disk using C++,
 this took a while, not as easy as I first thought, 
 I just finished it, so this test page can now copy binary files.
 
+https://felgo.com/developers/forums/t/issue-with-fileutils-copyfile-with-binary-content
+
 The concept is clear, I can configure the Languages I support, 
 the DocTypes I support, and the Browsers I support, 
 and I still need to add a feature to create a mixed model, that uses JavaScript,
